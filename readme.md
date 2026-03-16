@@ -1,7 +1,6 @@
+# *SHAFE ALAM*
 
-
-# *Data Structure & Algorithm*
-
+# Data Structure & Algorithm
   <img src="notes/Data structure and algorithm _1.jpg" alt="shafe_alam_note-1" width="1200" height="1200">
 
 ## *Big O Notation*
